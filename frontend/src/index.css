@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-green: #0f0;
+  --color-cyber-dark: #0a0a0a;
+  --color-cyber-panel: #111111;
+  --color-cyber-border: #333333;
+}
+
+body {
+  background-color: var(--color-cyber-dark);
+  color: var(--color-cyber-green);
+  margin: 0;
+}
+
+/* Custom scrollbar for terminal */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a; 
+}
+::-webkit-scrollbar-thumb {
+  background: #333; 
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0f0; 
+}

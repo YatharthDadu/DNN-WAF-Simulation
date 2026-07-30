@@ -1,0 +1,101 @@
+payload,label
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
+GET / HTTP/1.1,0
+GET /index.php?id=1 UNION SELECT,1
